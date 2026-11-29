@@ -1,0 +1,12 @@
+/* ---------- Brand intro (timings preserved from v18) ---------- */
+#juno-intro{display:none}
+@media screen and (prefers-reduced-motion:no-preference) and (forced-colors:none){
+  #juno-intro[data-playing]{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 46%,#2d2028 0%,#1c171b 45%,#161416 85%);animation:intro-exit 650ms cubic-bezier(.45,0,.22,1) 2050ms both}
+  .intro-lockup{position:relative;width:clamp(200px,46vw,352px);aspect-ratio:1133/361;-webkit-mask:url(images/juno-wordmark.webp) center/contain no-repeat;mask:url(images/juno-wordmark.webp) center/contain no-repeat}
+  .intro-lockup i,.intro-lockup b{position:absolute;left:0;right:0}
+  .intro-lockup i{inset-block:0 23%;background:linear-gradient(110deg,#eadfcf 30%,#fff9ea 41%,#dfbd8e 47%,#856e61 53%,transparent 63%);background-size:370% 100%;animation:intro-engrave 1450ms cubic-bezier(.22,.56,.24,1) both}
+  .intro-lockup b{inset-block:77% 0;background:#d9caba;animation:intro-caption 700ms ease-out 780ms both}
+}
+@keyframes intro-engrave{from{background-position:100% 50%}to{background-position:0% 50%}}
+@keyframes intro-caption{from{opacity:0}to{opacity:1}}
+@keyframes intro-exit{from{opacity:1}99%{visibility:visible}to{opacity:0;visibility:hidden}}
