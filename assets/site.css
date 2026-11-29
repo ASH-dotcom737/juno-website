@@ -344,7 +344,7 @@ legend{padding:0 8px;font:400 20px var(--serif);letter-spacing:-.01em;color:var(
 .s-photo img.alt{opacity:0}
 .s-open:hover .s-photo img,.s-open:focus-visible .s-photo img{transform:scale(1.04)}
 @media (hover:hover){.s-open:hover .s-photo img.alt{opacity:1}}
-.s-photo::after{content:"";position:absolute;inset:0;background:url(../images/juno-mark.svg) center/22% no-repeat;opacity:.12;mix-blend-mode:screen;pointer-events:auto}
+.s-photo::after{content:"";position:absolute;inset:0;pointer-events:auto}
 .views{position:absolute;right:10px;bottom:10px;z-index:1;padding:4px 8px;font-size:10.5px;letter-spacing:.08em;background:rgba(20,19,20,.66);backdrop-filter:blur(6px);color:#efe6d7;border-radius:2px}
 .s-cap{display:block;padding-top:12px}
 .s-name{display:block;font:400 clamp(19px,1.5vw,24px)/1.15 var(--serif);letter-spacing:-.02em;transition:color .2s}
@@ -412,7 +412,7 @@ dialog.look::backdrop{background:rgba(12,11,12,.8);backdrop-filter:blur(4px)}
 @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.985)}}
 .look-stage{position:relative;aspect-ratio:4/5;background:#1b191a;-webkit-user-select:none;user-select:none}
 .look-stage img{width:100%;height:100%;object-fit:cover;pointer-events:none;transition:opacity .25s}
-.look-stage::after{content:"";position:absolute;inset:0;background:url(../images/juno-mark.svg) center/18% no-repeat;opacity:.12;mix-blend-mode:screen}
+.look-stage::after{content:"";position:absolute;inset:0}
 .look-side{position:relative;padding:clamp(26px,3vw,44px);display:flex;flex-direction:column;align-items:flex-start;gap:16px}
 .look-side .x{position:absolute;top:12px;right:12px}
 .x{width:38px;height:38px;display:grid;place-items:center;border-radius:50%;transition:background .2s,color .2s}
